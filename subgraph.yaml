@@ -3,17 +3,14 @@ description: Uniswap is a decentralized protocol for automated token exchange on
 repository: https://github.com/Uniswap/uniswap-v2-subgraph
 schema:
   file: ./schema.graphql
-graft:
-  base: Qmc7K8dKoadu1VcHfAV45pN4sPnwZcU2okV6cuU4B7qQp1
-  block: 17308000
 dataSources:
   - kind: ethereum/contract
     name: Factory
-    network: mainnet
+    network: mode-testnet
     source:
-      address: '0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f'
+      address: '0x85aBcB8b86d6b938b34aD01291a25531E9597B8F'
       abi: Factory
-      startBlock: 10000834
+      startBlock: 0
     mapping:
       kind: ethereum/events
       apiVersion: 0.0.4
@@ -37,7 +34,7 @@ dataSources:
 templates:
   - kind: ethereum/contract
     name: Pair
-    network: mainnet
+    network: mode-testnet
     source:
       abi: Pair
     mapping:
